@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 13:04:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 12:53:45 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs</title>
+      <link>https://codeplaystudios.com/insights/multi-turn-agentic-rl-tunix-gemma-4-tpus</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/multi-turn-agentic-rl-tunix-gemma-4-tpus</guid>
+      <pubDate>Sun, 22 Nov 2026 11:50:41 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>A technical walkthrough for engineering teams on adopting multi-turn agentic reinforcement learning using Tunix, Gemma 4, and asynchronous vLLM rollouts on Google Cloud TPUs.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/11/multi-turn-agentic-rl-tunix-gemma-4-tpus/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Architecting Multi-Layered Authentication for Custom Gemini Enterprise UIs</title>
       <link>https://codeplaystudios.com/insights/architecting-multi-layered-auth-gemini-enterprise-uis</link>
@@ -448,15 +457,6 @@
       <category>Developer Tools</category>
       <description>The LitRPG hit Dungeon Crawler Carl prepares for a two-novel final chapter alongside a Peacock television adaptation from Seth MacFarlane&apos;s Fuzzy Door.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/dungeon-crawler-carl-franchise-expansion-peacock-novels/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>EA Sports FC 27 Early Review: Open-World Hubs and Persistent AI Issues</title>
-      <link>https://codeplaystudios.com/insights/ea-sports-fc-27-early-review-ai-hubs</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/ea-sports-fc-27-early-review-ai-hubs</guid>
-      <pubDate>Sun, 20 Sep 2026 08:49:02 GMT</pubDate>
-      <category>Emerging Technology</category>
-      <description>Early reviews for EA Sports FC 27 highlight structural shifts like &apos;The Grounds&apos; open-world hub and a revised Tactics system alongside persistent legacy AI pathing challenges.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/ea-sports-fc-27-early-review-ai-hubs/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
