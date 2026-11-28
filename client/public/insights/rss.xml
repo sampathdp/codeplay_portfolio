@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 14:26:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:41:35 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>How to Implement Offline Speech Recognition with Google AI Edge Gallery</title>
+      <link>https://codeplaystudios.com/insights/google-ai-edge-gallery-offline-speech-recognition</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-ai-edge-gallery-offline-speech-recognition</guid>
+      <pubDate>Sat, 28 Nov 2026 12:10:53 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Evaluating the system trade-offs and implementation pathways of Google AI Edge Gallery&apos;s local ASR and TTS pipelines for cross-platform applications.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/11/google-ai-edge-gallery-offline-speech-recognition/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>How Google Uses Gemini and Z3 to Catch Go Bugs Missed by Fuzzing</title>
       <link>https://codeplaystudios.com/insights/catching-go-bugs-gemini-z3-constraint-solver</link>
@@ -448,15 +457,6 @@
       <category>Developer Tools</category>
       <description>Embark Studios announces a limited-time October test for Arc Raiders featuring a toggle-based PvE mode, opening up new structural and economic options for extraction shooters.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/arc-raiders-october-test-pve-mode/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Bungie Unvaults Destiny 2 Content: Engineering Analysis</title>
-      <link>https://codeplaystudios.com/insights/bungie-unvaults-destiny-2-content-engineering-analysis</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/bungie-unvaults-destiny-2-content-engineering-analysis</guid>
-      <pubDate>Tue, 22 Sep 2026 08:50:00 GMT</pubDate>
-      <category>Open Source</category>
-      <description>Evaluating Bungie&apos;s decision to unvault Destiny 2 content through the lens of technical legacy asset integration, engine updates, and live-service maintenance costs.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/bungie-unvaults-destiny-2-content-engineering-analysis/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
