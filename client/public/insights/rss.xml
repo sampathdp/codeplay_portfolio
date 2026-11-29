@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:49:36 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Mitigating AI Agent Intent Hijacking With Semantic Governance Policies</title>
+      <link>https://codeplaystudios.com/insights/mitigating-ai-agent-intent-hijacking-semantic-governance</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/mitigating-ai-agent-intent-hijacking-semantic-governance</guid>
+      <pubDate>Sun, 29 Nov 2026 12:23:37 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s introduction of semantic governance policies and Agent Gateway provides a structured architectural approach to mitigating intent hijacking and indirect prompt injection during AI agent tool execution.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/11/mitigating-ai-agent-intent-hijacking-semantic-governance/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>How to Implement Offline Speech Recognition with Google AI Edge Gallery</title>
       <link>https://codeplaystudios.com/insights/google-ai-edge-gallery-offline-speech-recognition</link>
@@ -448,15 +457,6 @@
       <category>Gaming</category>
       <description>Grinding Gear Games has secured Steam Deck Verification for Path of Exile 2 ahead of its December 1.0 release, clearing prior UI hurdles.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/path-of-exile-2-steam-deck-verified/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Arc Raiders October Test Introduces Optional PvE Mode for Extraction Shooters</title>
-      <link>https://codeplaystudios.com/insights/arc-raiders-october-test-pve-mode</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/arc-raiders-october-test-pve-mode</guid>
-      <pubDate>Fri, 25 Sep 2026 09:02:48 GMT</pubDate>
-      <category>Developer Tools</category>
-      <description>Embark Studios announces a limited-time October test for Arc Raiders featuring a toggle-based PvE mode, opening up new structural and economic options for extraction shooters.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/arc-raiders-october-test-pve-mode/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
