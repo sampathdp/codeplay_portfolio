@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:49:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:15:52 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Evaluating Google Agent Gateway: Semantic Governance for AI Workflows</title>
+      <link>https://codeplaystudios.com/insights/evaluating-google-agent-gateway-semantic-governance</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/evaluating-google-agent-gateway-semantic-governance</guid>
+      <pubDate>Mon, 30 Nov 2026 14:13:44 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Evaluating Google&apos;s Agent Gateway semantic governance framework from a systems architecture and runtime security perspective.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/11/evaluating-google-agent-gateway-semantic-governance/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Mitigating AI Agent Intent Hijacking With Semantic Governance Policies</title>
       <link>https://codeplaystudios.com/insights/mitigating-ai-agent-intent-hijacking-semantic-governance</link>
@@ -448,15 +457,6 @@
       <category>Gaming</category>
       <description>Analyzing the corporate governance and legal hurdles of Summer Eternal&apos;s experimental player equity initiative, moving past the marketing headline to evaluate feasibility for indie studios.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/summer-eternal-player-ownership-equity-analysis/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Path of Exile 2 Achieves Steam Deck Verified Status Ahead of December Release</title>
-      <link>https://codeplaystudios.com/insights/path-of-exile-2-steam-deck-verified</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/path-of-exile-2-steam-deck-verified</guid>
-      <pubDate>Fri, 25 Sep 2026 09:03:13 GMT</pubDate>
-      <category>Gaming</category>
-      <description>Grinding Gear Games has secured Steam Deck Verification for Path of Exile 2 ahead of its December 1.0 release, clearing prior UI hurdles.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/path-of-exile-2-steam-deck-verified/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
