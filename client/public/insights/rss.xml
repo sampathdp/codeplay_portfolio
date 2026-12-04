@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 04:22:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:36:55 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Project Quantum Leap: Cloudflare Targets Full Post-Quantum Transition by 2027</title>
+      <link>https://codeplaystudios.com/insights/cloudflare-project-quantum-leap-2027</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/cloudflare-project-quantum-leap-2027</guid>
+      <pubDate>Fri, 04 Dec 2026 04:43:05 GMT</pubDate>
+      <category>Emerging Technology</category>
+      <description>Cloudflare has announced Project Quantum Leap, setting a target to transition its entire infrastructure to be fully post-quantum by 2027.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/cloudflare-project-quantum-leap-2027/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Evaluating Google Agent Gateway: Semantic Governance for AI Workflows</title>
       <link>https://codeplaystudios.com/insights/evaluating-google-agent-gateway-semantic-governance</link>
@@ -448,15 +457,6 @@
       <category>Emerging Technology</category>
       <description>Google Cloud API Gateway now natively supports the Model Context Protocol, allowing teams to expose REST services to AI agents via OpenAPI annotations without custom middleware.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/google-cloud-api-gateway-mcp-support-rest-apis/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Summer Eternal Proposes 5% Player Ownership: Legal and Business Realities</title>
-      <link>https://codeplaystudios.com/insights/summer-eternal-player-ownership-equity-analysis</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/summer-eternal-player-ownership-equity-analysis</guid>
-      <pubDate>Fri, 25 Sep 2026 09:03:39 GMT</pubDate>
-      <category>Gaming</category>
-      <description>Analyzing the corporate governance and legal hurdles of Summer Eternal&apos;s experimental player equity initiative, moving past the marketing headline to evaluate feasibility for indie studios.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/09/summer-eternal-player-ownership-equity-analysis/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
