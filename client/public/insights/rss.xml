@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:25:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:59:50 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Google&apos;s Token Misuse Detector: Architecture and Developer Impact</title>
+      <link>https://codeplaystudios.com/insights/googles-token-misuse-detector-architecture-and-developer-impact</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/googles-token-misuse-detector-architecture-and-developer-impact</guid>
+      <pubDate>Tue, 08 Dec 2026 14:48:46 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s Token Misuse detector introduces a two-stage statistical and LLM-based pipeline to combat runaway AI agent token consumption while preserving legitimate power user workflows.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/googles-token-misuse-detector-architecture-and-developer-impact/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Project Quantum Leap: Cloudflare Targets Full Post-Quantum Transition by 2027</title>
       <link>https://codeplaystudios.com/insights/cloudflare-project-quantum-leap-2027</link>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description>Analyzing how long-running intellectual properties manage legacy asset refreshes and anniversary milestones across physical and digital ecosystems, using the Pokémon 30th anniversary rollout as a case study.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/managing-legacy-asset-refreshes-pokemon-30th-anniversary/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Google Cloud API Gateway Adds Native Model Context Protocol Support for REST APIs</title>
-      <link>https://codeplaystudios.com/insights/google-cloud-api-gateway-mcp-support-rest-apis</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-cloud-api-gateway-mcp-support-rest-apis</guid>
-      <pubDate>Thu, 01 Oct 2026 10:24:14 GMT</pubDate>
-      <category>Emerging Technology</category>
-      <description>Google Cloud API Gateway now natively supports the Model Context Protocol, allowing teams to expose REST services to AI agents via OpenAPI annotations without custom middleware.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/google-cloud-api-gateway-mcp-support-rest-apis/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
