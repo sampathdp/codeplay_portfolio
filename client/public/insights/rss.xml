@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:30:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:19:32 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>IO Interactive Releases Free 007 First Light DLC With Permadeath</title>
+      <link>https://codeplaystudios.com/insights/007-first-light-free-dlc-permadeath-roguelite</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/007-first-light-free-dlc-permadeath-roguelite</guid>
+      <pubDate>Thu, 10 Dec 2026 18:46:33 GMT</pubDate>
+      <category>Emerging Technology</category>
+      <description>IO Interactive expands 007 First Light with a free DLC bundle introducing optional campaign permadeath and a roguelite simulation mode.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/007-first-light-free-dlc-permadeath-roguelite/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Securing Machine-to-Machine Access for Gemini Enterprise Agents</title>
       <link>https://codeplaystudios.com/insights/securing-machine-to-machine-access-gemini-enterprise-agents</link>
@@ -448,15 +457,6 @@
       <category>Artificial Intelligence</category>
       <description>Google has announced the Gemini 4 Argon model on its official research blog, marking a new phase in its AI model family rollout.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/google-announces-gemini-4-argon/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Valve Releases SteamOS 3.8.28 Stable With Expanded Hardware Support</title>
-      <link>https://codeplaystudios.com/insights/steamos-3-8-28-stable-release</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/steamos-3-8-28-stable-release</guid>
-      <pubDate>Thu, 01 Oct 2026 10:25:03 GMT</pubDate>
-      <category>Gaming</category>
-      <description>Valve has officially pushed SteamOS 3.8.28 to the stable channel, bringing targeted enhancements to the Steam Deck, Steam Machine, and broader hardware ecosystems.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/steamos-3-8-28-stable-release/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
