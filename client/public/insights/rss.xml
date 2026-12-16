@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:44:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:48:08 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>OpenAI Announces Skydive: Real-Time macOS Visual Operation for ChatGPT</title>
+      <link>https://codeplaystudios.com/insights/openai-announces-skydive-macos-visual-operation</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/openai-announces-skydive-macos-visual-operation</guid>
+      <pubDate>Tue, 15 Dec 2026 23:40:23 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>OpenAI&apos;s Skydive release brings real-time macOS visual observation and desktop operation to ChatGPT, shifting user interaction toward direct UI-driven automation.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/openai-announces-skydive-macos-visual-operation/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>IO Interactive Releases Free 007 First Light DLC With Permadeath</title>
       <link>https://codeplaystudios.com/insights/007-first-light-free-dlc-permadeath-roguelite</link>
@@ -448,15 +457,6 @@
       <category>Developer Tools</category>
       <description>An analysis of how Sparse VideoGen and optimized Splash Attention kernels address the quadratic latency bottleneck of video diffusion on Google TPUs through hardware-aware sparsity.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/accelerating-spatio-temporal-attention-video-diffusion-tpus/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Google Announces Gemini 4 Argon: What We Know So Far</title>
-      <link>https://codeplaystudios.com/insights/google-announces-gemini-4-argon</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-announces-gemini-4-argon</guid>
-      <pubDate>Fri, 02 Oct 2026 10:00:20 GMT</pubDate>
-      <category>Artificial Intelligence</category>
-      <description>Google has announced the Gemini 4 Argon model on its official research blog, marking a new phase in its AI model family rollout.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/google-announces-gemini-4-argon/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
