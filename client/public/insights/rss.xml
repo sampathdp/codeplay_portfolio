@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:40:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:17:29 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Google Announces Gemini Titanium for Frontier Cyber Defense</title>
+      <link>https://codeplaystudios.com/insights/google-gemini-titanium-frontier-cyber-defense</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-gemini-titanium-frontier-cyber-defense</guid>
+      <pubDate>Thu, 17 Dec 2026 10:21:00 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>An engineering and risk-management evaluation of Google and DeepMind&apos;s Gemini Titanium announcement for frontier cyber defense.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/google-gemini-titanium-frontier-cyber-defense/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>OpenAI Announces Skydive: Real-Time macOS Visual Operation for ChatGPT</title>
       <link>https://codeplaystudios.com/insights/openai-announces-skydive-macos-visual-operation</link>
@@ -448,15 +457,6 @@
       <category>Software Development</category>
       <description>Examining the critical role of routine runtime updates in VR stability through the release of SteamVR Beta 2.18.2.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/steamvr-beta-2-18-2-runtime-stability/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>How Sparse VideoGen and Splash Attention Speed Up Video Diffusion on TPUs</title>
-      <link>https://codeplaystudios.com/insights/accelerating-spatio-temporal-attention-video-diffusion-tpus</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/accelerating-spatio-temporal-attention-video-diffusion-tpus</guid>
-      <pubDate>Fri, 02 Oct 2026 10:00:46 GMT</pubDate>
-      <category>Developer Tools</category>
-      <description>An analysis of how Sparse VideoGen and optimized Splash Attention kernels address the quadratic latency bottleneck of video diffusion on Google TPUs through hardware-aware sparsity.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/accelerating-spatio-temporal-attention-video-diffusion-tpus/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
