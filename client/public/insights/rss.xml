@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:27:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:23:16 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Self-Evolving AI in Practice: Six Emerging Enterprise Patterns</title>
+      <link>https://codeplaystudios.com/insights/self-evolving-ai-enterprise-patterns</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/self-evolving-ai-enterprise-patterns</guid>
+      <pubDate>Mon, 21 Dec 2026 11:02:43 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s architectural guidance on recursive self-improving AI outlines how enterprises can implement governed, closed-loop systems while maintaining deterministic control.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/self-evolving-ai-enterprise-patterns/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Mistral 5 Flash and Nano Now Available on Vercel AI Gateway</title>
       <link>https://codeplaystudios.com/insights/mistral-5-flash-nano-vercel-ai-gateway</link>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description>Cloudflare has introduced Clef, a new offering encompassing open-weight decision models and a reinforcement learning fine-tuning platform, opening up fresh architectural options for edge-adjacent automation.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/cloudflare-clef-open-weight-models-rl-fine-tuning/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Cloudflare Launches OHTTP Gateway for Privacy-Preserving Proxy Architecture</title>
-      <link>https://codeplaystudios.com/insights/cloudflare-launches-ohttp-gateway</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/cloudflare-launches-ohttp-gateway</guid>
-      <pubDate>Sat, 03 Oct 2026 09:23:41 GMT</pubDate>
-      <category>Emerging Technology</category>
-      <description>Analyzing the technical and architectural implications of Cloudflare&apos;s new OHTTP Gateway for engineering teams implementing privacy-preserving proxy infrastructure.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/cloudflare-launches-ohttp-gateway/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
