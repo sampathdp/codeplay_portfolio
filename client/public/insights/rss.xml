@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:09:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:52:37 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Google DeepMind Details Gemini Post-Training Lifecycle in New Technical Q&amp;A</title>
+      <link>https://codeplaystudios.com/insights/google-deepmind-gemini-post-training-lifecycle</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-deepmind-gemini-post-training-lifecycle</guid>
+      <pubDate>Wed, 23 Dec 2026 10:42:15 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google DeepMind published an official Q&amp;A with Melvin Johnson on December 22, 2026, detailing the post-training lifecycle of the Gemini model family and how raw base models are adapted into production-ready assistants.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/google-deepmind-gemini-post-training-lifecycle/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Self-Evolving AI in Practice: Six Emerging Enterprise Patterns</title>
       <link>https://codeplaystudios.com/insights/self-evolving-ai-enterprise-patterns</link>
@@ -448,15 +457,6 @@
       <category>Gaming</category>
       <description>Analyzing the tactical rollout and platform implications of the Gears of War: E-Day early access launch.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/gears-of-war-e-day-early-access-launch/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Cloudflare Releases Clef: Open-Weight Decision Models and RL Fine-Tuning</title>
-      <link>https://codeplaystudios.com/insights/cloudflare-clef-open-weight-models-rl-fine-tuning</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/cloudflare-clef-open-weight-models-rl-fine-tuning</guid>
-      <pubDate>Sat, 03 Oct 2026 09:24:05 GMT</pubDate>
-      <category>Open Source</category>
-      <description>Cloudflare has introduced Clef, a new offering encompassing open-weight decision models and a reinforcement learning fine-tuning platform, opening up fresh architectural options for edge-adjacent automation.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/cloudflare-clef-open-weight-models-rl-fine-tuning/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
