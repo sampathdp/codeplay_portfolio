@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:18:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:28:36 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>How Google Built an Enterprise Agent Platform Using ADK and MCP</title>
+      <link>https://codeplaystudios.com/insights/google-data-center-supply-chain-ai-platform-adk-mcp</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-data-center-supply-chain-ai-platform-adk-mcp</guid>
+      <pubDate>Sun, 27 Dec 2026 10:38:23 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s unified AI platform architecture for data center supply chains combines an Agent Development Kit and Model Context Protocol over Spanner and BigQuery, establishing a blueprint for governed enterprise agent systems.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/google-data-center-supply-chain-ai-platform-adk-mcp/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Google DeepMind Details Gemini Post-Training Lifecycle in New Technical Q&amp;A</title>
       <link>https://codeplaystudios.com/insights/google-deepmind-gemini-post-training-lifecycle</link>
@@ -448,15 +457,6 @@
       <category>Big Tech</category>
       <description>Apple&apos;s publication of the Apple Pass Designer on its developer portal offers a new official resource for exploring Apple Wallet asset creation.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/apple-releases-apple-pass-designer-resource/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Gears of War: E-Day Early Access Begins for Premium and Game Pass Players</title>
-      <link>https://codeplaystudios.com/insights/gears-of-war-e-day-early-access-launch</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/gears-of-war-e-day-early-access-launch</guid>
-      <pubDate>Sat, 03 Oct 2026 09:24:28 GMT</pubDate>
-      <category>Gaming</category>
-      <description>Analyzing the tactical rollout and platform implications of the Gears of War: E-Day early access launch.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/gears-of-war-e-day-early-access-launch/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
