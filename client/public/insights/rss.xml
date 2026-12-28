@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:28:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:44:20 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Invoking Gemini Enterprise Agents via Managed A2A: A Developer&apos;s Guide</title>
+      <link>https://codeplaystudios.com/insights/invoking-gemini-enterprise-agents-managed-a2a</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/invoking-gemini-enterprise-agents-managed-a2a</guid>
+      <pubDate>Mon, 28 Dec 2026 12:10:14 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google has published architectural guidance for invoking custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external applications using a managed A2A 0.3.0 proxy.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/invoking-gemini-enterprise-agents-managed-a2a/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>How Google Built an Enterprise Agent Platform Using ADK and MCP</title>
       <link>https://codeplaystudios.com/insights/google-data-center-supply-chain-ai-platform-adk-mcp</link>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description>The latest Battlestar Galactica release introduces a new commanding officer, marking a distinct shift away from legacy franchise leadership.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/battlestar-galactica-update-new-captain/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Apple Releases Apple Pass Designer Resource for Wallet Assets</title>
-      <link>https://codeplaystudios.com/insights/apple-releases-apple-pass-designer-resource</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/apple-releases-apple-pass-designer-resource</guid>
-      <pubDate>Sun, 04 Oct 2026 10:01:22 GMT</pubDate>
-      <category>Big Tech</category>
-      <description>Apple&apos;s publication of the Apple Pass Designer on its developer portal offers a new official resource for exploring Apple Wallet asset creation.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/apple-releases-apple-pass-designer-resource/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
