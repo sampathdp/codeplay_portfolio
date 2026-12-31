@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:20:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:45:10 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
+      <link>https://codeplaystudios.com/insights/adk-kotlin-2-graph-workflows-jvm</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/adk-kotlin-2-graph-workflows-jvm</guid>
+      <pubDate>Thu, 31 Dec 2026 11:27:10 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Evaluating Google&apos;s Agent Development Kit for Kotlin 2.0 through a JVM engineering lens, focusing on its graph-based workflow orchestration and type-safe DSL.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/12/adk-kotlin-2-graph-workflows-jvm/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Invoking Gemini Enterprise Agents via Managed A2A: A Developer&apos;s Guide</title>
       <link>https://codeplaystudios.com/insights/invoking-gemini-enterprise-agents-managed-a2a</link>
@@ -448,15 +457,6 @@
       <category>Emerging Technology</category>
       <description>The release of the Quake Rooftops Jam highlights the ongoing durability of classic BSP architecture and the strength of modern community-driven level design.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/quake-rooftops-jam-bsp-architecture-analysis/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Battlestar Galactica Update Shifts Franchise Leadership to New Captain</title>
-      <link>https://codeplaystudios.com/insights/battlestar-galactica-update-new-captain</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/battlestar-galactica-update-new-captain</guid>
-      <pubDate>Sun, 04 Oct 2026 10:01:49 GMT</pubDate>
-      <category>Open Source</category>
-      <description>The latest Battlestar Galactica release introduces a new commanding officer, marking a distinct shift away from legacy franchise leadership.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/battlestar-galactica-update-new-captain/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
