@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:45:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:15:47 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Google&apos;s ARD and AI Catalog: A Framework for Agentic Web Discovery</title>
+      <link>https://codeplaystudios.com/insights/google-ard-ai-catalog-agentic-web</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/google-ard-ai-catalog-agentic-web</guid>
+      <pubDate>Fri, 01 Jan 2027 11:40:56 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s publication on ARD and AI Catalog outlines a foundational framework for federated agent discovery and verifiable trust across the agentic web.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2027/01/google-ard-ai-catalog-agentic-web/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
       <link>https://codeplaystudios.com/insights/adk-kotlin-2-graph-workflows-jvm</link>
@@ -448,15 +457,6 @@
       <category>Open Source</category>
       <description>Jagex has outlined its multi-year content roadmap for RuneScape: Dragonwilds, detailing structural plans for 2026 and 2027 following the survival game&apos;s 1.0 cross-platform launch.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/runescape-dragonwilds-2026-2027-content-roadmap/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Quake Rooftops Jam Demonstrates Modern Community Level Design in Classic BSP Architecture</title>
-      <link>https://codeplaystudios.com/insights/quake-rooftops-jam-bsp-architecture-analysis</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/quake-rooftops-jam-bsp-architecture-analysis</guid>
-      <pubDate>Sun, 04 Oct 2026 15:29:16 GMT</pubDate>
-      <category>Emerging Technology</category>
-      <description>The release of the Quake Rooftops Jam highlights the ongoing durability of classic BSP architecture and the strength of modern community-driven level design.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/quake-rooftops-jam-bsp-architecture-analysis/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>

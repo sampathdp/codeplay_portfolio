@@ -11,6 +11,90 @@ import type { InsightsArticle } from "@/lib/insights/types";
 export const INSIGHTS_ARTICLES: InsightsArticle[] = [
   {
     "status": "published",
+    "id": "e2c11175-b3bd-434c-adab-b872bad5ddb6",
+    "slug": "google-ard-ai-catalog-agentic-web",
+    "title": "Google's ARD and AI Catalog: A Framework for Agentic Web Discovery",
+    "dek": "Google's publication on ARD and AI Catalog outlines a foundational framework for federated agent discovery and verifiable trust across the agentic web.",
+    "category": "artificial-intelligence",
+    "categoryName": "Artificial Intelligence",
+    "tags": [
+      {
+        "name": "Google",
+        "slug": "google"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "slug": "artificial-intelligence"
+      },
+      {
+        "name": "ARD",
+        "slug": "ard"
+      },
+      {
+        "name": "AI Catalog",
+        "slug": "ai-catalog"
+      },
+      {
+        "name": "Agentic Web",
+        "slug": "agentic-web"
+      },
+      {
+        "name": "Autonomous Agents",
+        "slug": "autonomous-agents"
+      }
+    ],
+    "body": "# Google's ARD and AI Catalog: A Framework for Agentic Web Discovery\n\n*Google's publication on ARD and AI Catalog outlines a foundational framework for federated agent discovery and verifiable trust across the agentic web.*\n\n## Quick Summary\n\n- Google published an official guide on the Google Developers Blog detailing the use of ARD and AI Catalog.\n- The framework focuses on federating autonomous agent discovery with verifiable trust across independent domains.\n- Distributed agent architectures require cross-domain validation to securely scale multi-agent interactions.\n\n## What Changed?\n\nAccording to the official publication on the [Google Developers Blog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/), Google outlined a framework utilizing ARD and AI Catalog. This guidance addresses a primary hurdle in distributed software ecosystems: how independent systems can discover autonomous agents and verify their legitimacy without relying on a single centralized authority.\n\n## Technical Impact\n\nAgent discovery requires standardized mechanisms for locating, querying, and interacting with autonomous software agents distributed across open networks. The integration of ARD and AI Catalog introduces federated trust mechanisms. In distributed architectures, federated trust allows independent domains to programmatically verify the identity, provenance, and operational boundaries of external agents before establishing communication channels.\n\n## What This Means for Businesses\n\nFor enterprises, cross-domain autonomous agent deployment opens pathways to secure inter-organizational automation. As businesses deploy internal agents for supply chain management, customer routing, and B2B transactions, a trusted discovery layer ensures that enterprise systems interact only with verified external entities. This mitigates unauthorized data exposure and supply chain injection risks in multi-agent environments. For software studios and regional tech hubs across South Asia scaling automated client pipelines, establishing reliable validation layers prevents integration faults early.\n\n## Developer Impact\n\nEngineers building and integrating autonomous software agents must prepare for shifts in endpoint registration and validation workflows. Rather than hardcoding service endpoints, development teams will need to integrate discovery protocols like ARD and catalog management systems like AI Catalog into their deployment pipelines, ensuring agents publish verifiable metadata and credentials.\n\n## Limitations\n\nCurrent documentation leaves several critical questions open. The exact technical specifications, protocol definitions, and API schemas for ARD and AI Catalog are not detailed in the available source material. Specific performance benchmarks, latency overheads for cross-domain verification, and backward-compatibility parameters remain unaddressed.\n\n## CodePlay Developer Take\n\nFrom a development perspective, establishing trust boundaries in multi-agent ecosystems is difficult. While centralized registries offer simplicity, they introduce single points of failure and vendor lock-in. A federated approach using ARD and AI Catalog suggests a path toward decentralized service meshes tailored specifically for LLM-driven and autonomous workflows, provided the underlying protocols remain open and extensible.\n\n## CodePlay Verdict\n\nGoogle's guidance marks an early conceptual step toward standardizing the agentic web. Teams must wait for granular API documentation and implementation specifications before committing major engineering resources, though the architectural direction toward federated discovery and verifiable trust is timely.\n\n## Sources & Further Reading\n\n- [Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog](https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/) — primary source",
+    "keyTakeaways": [],
+    "take": {
+      "developerTake": "Federated agent discovery requires moving away from static service registries toward dynamic trust models that can verify external agent integrity across trust domains.",
+      "businessImpact": "Enterprises can safely automate cross-organizational workflows only if underlying agent catalogs provide cryptographic or verifiable proof of identity and operational scope.",
+      "developerImpact": "Engineering teams must design agent services to publish standardized metadata and trust assertions compatible with emerging federated discovery catalogs.",
+      "technicalExplanation": "",
+      "risksAndLimitations": "The lack of published API specifications and protocol details in current documentation means teams cannot yet build production integrations against ARD and AI Catalog.",
+      "whyItMatters": "As autonomous agents proliferate across the web, unstructured discovery will lead to severe security vulnerabilities without federated trust architectures.",
+      "actionableRecommendations": "Monitor official developer documentation for upcoming ARD and AI Catalog specification releases while auditing internal agent architectures for metadata readiness."
+    },
+    "sources": [
+      {
+        "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+        "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+        "publisher": "developers.googleblog.com",
+        "role": "primary"
+      }
+    ],
+    "heroImage": {
+      "src": "https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2027/01/google-ard-ai-catalog-agentic-web/primary.webp",
+      "alt": "Image for: Google's ARD and AI Catalog: A Framework for Agentic Web Discovery",
+      "width": 1600,
+      "height": 900,
+      "ogSrc": "https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2027/01/google-ard-ai-catalog-agentic-web/primary.webp",
+      "aiGenerated": false,
+      "kind": "stock",
+      "credit": {
+        "provider": "source",
+        "sourceUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/discovery_islands_header_comic.2e16d0ba.fill-1200x600.jpg",
+        "photographer": "developers.googleblog.com",
+        "photographerUrl": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+      }
+    },
+    "author": "CodePlay Studios Editorial Team",
+    "authorRole": "CodePlay Insights Editorial Team",
+    "readingMinutes": 3,
+    "publishedAt": "2027-01-01T11:40:56.218+00:00",
+    "updatedAt": "2027-01-01T11:40:56.875991+00:00",
+    "seo": {
+      "title": "Google ARD & AI Catalog: Framework for Agentic Web Discovery",
+      "description": "Explore Google's guide on ARD and AI Catalog. Learn how this foundational framework enables federated agent discovery and verifiable trust.",
+      "canonicalUrl": "https://codeplaystudios.com/insights/google-ard-ai-catalog-agentic-web"
+    },
+    "articleType": "tech_analysis",
+    "featured": true,
+    "trending": false,
+    "breaking": false,
+    "viewCount": 0
+  },
+  {
+    "status": "published",
     "id": "00150773-60cf-4ab3-a2c2-b067b024bd57",
     "slug": "adk-kotlin-2-graph-workflows-jvm",
     "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
@@ -85,7 +169,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-31T11:27:10.326+00:00",
-    "updatedAt": "2026-12-31T12:11:22.304927+00:00",
+    "updatedAt": "2027-01-01T04:39:45.298033+00:00",
     "seo": {
       "title": "ADK for Kotlin 2.0: Graph-Based Workflows for JVM Agents",
       "description": "Explore Google's Agent Development Kit for Kotlin 2.0. Learn how graph-based workflows, typed DSLs, and Spring AI integration impact JVM developers.",
@@ -95,7 +179,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 1
+    "viewCount": 4
   },
   {
     "status": "published",
@@ -173,7 +257,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-28T12:10:14.438+00:00",
-    "updatedAt": "2026-12-31T09:54:14.091843+00:00",
+    "updatedAt": "2026-12-31T12:48:00.977931+00:00",
     "seo": {
       "title": "Invoking Gemini Enterprise Agents via Managed A2A Proxy",
       "description": "Learn how to invoke custom Gemini Enterprise chat agents from external applications using Google's managed A2A 0.3.0 HTTP+JSON proxy architecture.",
@@ -183,7 +267,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 10
+    "viewCount": 11
   },
   {
     "status": "published",
@@ -265,7 +349,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-27T10:38:23.148+00:00",
-    "updatedAt": "2026-12-31T10:22:16.148632+00:00",
+    "updatedAt": "2026-12-31T12:48:05.131072+00:00",
     "seo": {
       "title": "Google's Data Center Supply Chain AI Platform: ADK and MCP Blueprint",
       "description": "Explore Google's enterprise agent platform architecture, built with ADK and Model Context Protocol over Spanner and BigQuery for supply chain data.",
@@ -275,7 +359,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 8
+    "viewCount": 9
   },
   {
     "status": "published",
@@ -353,7 +437,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-23T10:42:15.148+00:00",
-    "updatedAt": "2026-12-31T12:35:48.635409+00:00",
+    "updatedAt": "2026-12-31T12:48:08.914361+00:00",
     "seo": {
       "title": "Google DeepMind Details Gemini Post-Training Lifecycle",
       "description": "Explore Google DeepMind's official Q&A on the Gemini post-training lifecycle, detailing how base models are adapted into production-ready assistants.",
@@ -363,7 +447,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 23
+    "viewCount": 24
   },
   {
     "status": "published",
@@ -433,7 +517,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-21T11:02:43.573+00:00",
-    "updatedAt": "2026-12-30T12:23:36.639894+00:00",
+    "updatedAt": "2026-12-31T12:48:13.628354+00:00",
     "seo": {
       "title": "Self-Evolving AI in Practice: Six Enterprise Patterns",
       "description": "Explore Google's architectural guidance on recursive self-improving AI systems, covering closed-loop evaluation and governed enterprise deployment.",
@@ -443,7 +527,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 20
+    "viewCount": 21
   },
   {
     "status": "published",
@@ -519,7 +603,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-12-18T09:58:28.277+00:00",
-    "updatedAt": "2026-12-31T11:57:01.855765+00:00",
+    "updatedAt": "2026-12-31T12:48:17.573733+00:00",
     "seo": {
       "title": "Mistral 5 Flash & Nano Now on Vercel AI Gateway",
       "description": "Mistral 5 Flash and Nano models are now available on Vercel AI Gateway, offering engineering teams streamlined API routing for lightweight models.",
@@ -529,7 +613,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 22
+    "viewCount": 23
   },
   {
     "status": "published",
@@ -605,7 +689,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-12-17T10:21:00.237+00:00",
-    "updatedAt": "2026-12-31T12:33:11.357239+00:00",
+    "updatedAt": "2026-12-31T12:48:22.190356+00:00",
     "seo": {
       "title": "Google Announces Gemini Titanium for Frontier Cyber Defense",
       "description": "An engineering evaluation of Google and DeepMind's Gemini Titanium announcement for frontier cyber defense, analyzing current facts and limitations.",
@@ -615,7 +699,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 23
+    "viewCount": 24
   },
   {
     "status": "published",
@@ -695,7 +779,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-12-15T23:40:23.172+00:00",
-    "updatedAt": "2026-12-30T12:23:46.99979+00:00",
+    "updatedAt": "2026-12-31T12:48:26.363979+00:00",
     "seo": {
       "title": "OpenAI Announces Skydive for Real-Time macOS UI Operation",
       "description": "OpenAI's Skydive release brings real-time macOS visual observation and desktop operation to ChatGPT, shifting interaction to direct UI automation.",
@@ -705,7 +789,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 23
+    "viewCount": 25
   },
   {
     "status": "published",
@@ -787,7 +871,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-12-10T18:46:33.582+00:00",
-    "updatedAt": "2026-12-31T12:24:09.850757+00:00",
+    "updatedAt": "2026-12-31T22:43:00.916281+00:00",
     "seo": {
       "title": "007 First Light Free DLC Adds Permadeath and Roguelite Mode",
       "description": "IO Interactive expands 007 First Light with a free DLC bundle introducing optional campaign permadeath, a roguelite tactical mode, and new gadgets.",
@@ -797,7 +881,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 29
+    "viewCount": 31
   },
   {
     "status": "published",
@@ -875,7 +959,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-09T17:13:50.232+00:00",
-    "updatedAt": "2026-12-30T22:28:42.297761+00:00",
+    "updatedAt": "2026-12-31T13:28:08.917865+00:00",
     "seo": {
       "title": "Securing M2M Access for Gemini Enterprise Agents",
       "description": "Explore Google's architectural guidance for implementing keyless, least-privilege machine-to-machine authentication for Gemini Enterprise agents using IAM.",
@@ -885,7 +969,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 32
+    "viewCount": 34
   },
   {
     "status": "published",
@@ -955,7 +1039,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-08T14:48:46.246+00:00",
-    "updatedAt": "2026-12-30T12:23:57.684245+00:00",
+    "updatedAt": "2027-01-01T05:14:15.155286+00:00",
     "seo": {
       "title": "Google's Token Misuse Detector: Architecture & Developer Impact",
       "description": "Explore Google's Token Misuse detector architecture, examining how its two-stage pipeline mitigates runaway AI agent token consumption and infinite loops.",
@@ -965,7 +1049,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 34
+    "viewCount": 37
   },
   {
     "status": "published",
@@ -1035,7 +1119,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-12-04T04:43:05.527+00:00",
-    "updatedAt": "2026-12-31T11:49:13.18385+00:00",
+    "updatedAt": "2026-12-31T12:48:43.252645+00:00",
     "seo": {
       "title": "Cloudflare Project Quantum Leap: 2027 Post-Quantum Target",
       "description": "Cloudflare announces Project Quantum Leap to transition its edge infrastructure to be fully post-quantum by 2027. Read the developer implications.",
@@ -1045,7 +1129,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 41
+    "viewCount": 42
   },
   {
     "status": "published",
@@ -1119,7 +1203,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-30T14:13:44.689+00:00",
-    "updatedAt": "2026-12-31T11:24:04.227769+00:00",
+    "updatedAt": "2026-12-31T12:48:47.750535+00:00",
     "seo": {
       "title": "Evaluating Google Agent Gateway for Semantic AI Governance",
       "description": "Explore Google's Agent Gateway framework for semantic AI governance, inline tool call evaluation, and runtime security in LLM workflows.",
@@ -1129,7 +1213,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 44
+    "viewCount": 45
   },
   {
     "status": "published",
@@ -1203,7 +1287,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-29T12:23:37.171+00:00",
-    "updatedAt": "2026-12-30T12:24:08.794961+00:00",
+    "updatedAt": "2026-12-31T13:16:37.004043+00:00",
     "seo": {
       "title": "Securing AI Agents Against Intent Hijacking via Semantic Governance",
       "description": "Learn how Google's semantic governance policies and Agent Gateway mitigate intent hijacking and indirect prompt injection during AI agent tool execution.",
@@ -1213,7 +1297,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 44
+    "viewCount": 46
   },
   {
     "status": "published",
@@ -1299,7 +1383,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-28T12:10:53.806+00:00",
-    "updatedAt": "2026-12-31T11:14:43.048737+00:00",
+    "updatedAt": "2026-12-31T14:13:03.715677+00:00",
     "seo": {
       "title": "Implementing Offline Speech Recognition with Google AI Edge Gallery",
       "description": "Explore system trade-offs and implementation pathways for on-device ASR and TTS pipelines using Google AI Edge Gallery, MediaPipe, and LiteRT.",
@@ -1309,7 +1393,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 49
+    "viewCount": 51
   },
   {
     "status": "published",
@@ -1391,7 +1475,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-27T12:57:48.506+00:00",
-    "updatedAt": "2026-12-31T12:21:35.896699+00:00",
+    "updatedAt": "2026-12-31T12:49:00.179953+00:00",
     "seo": {
       "title": "Catching Go Bugs With Gemini and Z3 Constraint Solver",
       "description": "Discover how Google combines Gemini 4 Argon, the Z3 constraint solver, and Go compiler traps to detect out-of-bounds panics that standard fuzzing misses.",
@@ -1401,7 +1485,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 53
+    "viewCount": 54
   },
   {
     "status": "published",
@@ -1479,7 +1563,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-26T13:01:01.901+00:00",
-    "updatedAt": "2026-12-30T12:24:20.966939+00:00",
+    "updatedAt": "2026-12-31T13:24:47.130505+00:00",
     "seo": {
       "title": "Analyzing Gemini Enterprise Agent Anomaly Detection",
       "description": "A technical examination of Google's Agent Anomaly Detection guide for Gemini Enterprise, covering runtime telemetry and security monitoring.",
@@ -1489,7 +1573,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 48
+    "viewCount": 50
   },
   {
     "status": "published",
@@ -1567,7 +1651,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-22T11:50:41.988+00:00",
-    "updatedAt": "2026-12-31T12:02:16.056769+00:00",
+    "updatedAt": "2026-12-31T12:49:08.467064+00:00",
     "seo": {
       "title": "Agentic Reinforcement Learning with Tunix and Gemma 4 on TPUs",
       "description": "Explore how engineering teams can implement multi-turn agentic reinforcement learning using Tunix, Gemma 4, and asynchronous vLLM on Google TPUs.",
@@ -1577,7 +1661,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 47
+    "viewCount": 48
   },
   {
     "status": "published",
@@ -1651,7 +1735,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-21T11:38:16.378+00:00",
-    "updatedAt": "2026-12-30T12:24:28.227774+00:00",
+    "updatedAt": "2026-12-31T13:09:46.802901+00:00",
     "seo": {
       "title": "Gemini Enterprise Auth: Custom UI Implementation Guide",
       "description": "Learn how to architect multi-layered authentication for custom enterprise user interfaces built on the Gemini Enterprise :streamAssist API.",
@@ -1661,7 +1745,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 52
+    "viewCount": 54
   },
   {
     "status": "published",
@@ -1735,7 +1819,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-09T11:58:48.971+00:00",
-    "updatedAt": "2026-12-31T12:03:26.423105+00:00",
+    "updatedAt": "2026-12-31T12:49:16.669799+00:00",
     "seo": {
       "title": "Build Generative UI Apps Using A2UI & CopilotKit",
       "description": "Learn how to build generative user interfaces using Google's A2UI approach and CopilotKit agents across frameworks like LangChain and Microsoft.",
@@ -1745,7 +1829,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 79
+    "viewCount": 80
   },
   {
     "status": "published",
@@ -1823,7 +1907,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-08T10:41:10.58+00:00",
-    "updatedAt": "2026-12-31T12:30:38.026234+00:00",
+    "updatedAt": "2026-12-31T12:49:21.19758+00:00",
     "seo": {
       "title": "Google LiteRT Tensor API for Native Edge Model Authoring",
       "description": "Google's new LiteRT Tensor API gives developers native C++ control over model graphs on edge devices, targeting heterogeneous hardware.",
@@ -1833,7 +1917,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 73
+    "viewCount": 74
   },
   {
     "status": "published",
@@ -1911,7 +1995,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-07T10:36:28.894+00:00",
-    "updatedAt": "2026-12-30T12:24:39.286491+00:00",
+    "updatedAt": "2026-12-31T13:21:29.800624+00:00",
     "seo": {
       "title": "Architecting Governed, Self-Evolving AI Agents on Google Cloud",
       "description": "Explore the architecture of Project Chrysalis on Google Cloud. Learn how autonomous feedback loops and security gates enable rapid incident remediation.",
@@ -1921,7 +2005,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 64
+    "viewCount": 66
   },
   {
     "status": "published",
@@ -1995,7 +2079,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-11-04T11:25:20.201+00:00",
-    "updatedAt": "2026-12-30T12:24:42.785105+00:00",
+    "updatedAt": "2026-12-31T13:01:44.39941+00:00",
     "seo": {
       "title": "Routing Tasks Across Gemini Models With Classifiers",
       "description": "Learn how engineering teams can utilize lightweight classifiers to intelligently route autonomous coding tasks across Gemini models and thinking levels.",
@@ -2005,7 +2089,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 79
+    "viewCount": 81
   },
   {
     "status": "published",
@@ -2089,7 +2173,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-11-03T11:14:35.275+00:00",
-    "updatedAt": "2026-12-31T12:07:20.353563+00:00",
+    "updatedAt": "2026-12-31T12:49:33.67646+00:00",
     "seo": {
       "title": "Scaling Git at OpenAI: Pando and AI Code Generation Architecture",
       "description": "Examine OpenAI's Pando, a custom Git-compatible backend designed to handle the massive version control scale driven by AI-generated code workflows.",
@@ -2099,7 +2183,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 68
+    "viewCount": 69
   },
   {
     "status": "published",
@@ -2173,7 +2257,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-11-02T11:35:03.727+00:00",
-    "updatedAt": "2026-12-30T12:24:49.471147+00:00",
+    "updatedAt": "2026-12-31T13:14:46.819229+00:00",
     "seo": {
       "title": "Building Conversational Commerce with Multi-Agent Swarms on GCP",
       "description": "Learn how to architect scalable multi-agent conversational commerce systems on Google Cloud Platform using modern AI frameworks and cloud infrastructure.",
@@ -2183,7 +2267,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 68
+    "viewCount": 70
   },
   {
     "status": "published",
@@ -2257,7 +2341,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 2,
     "publishedAt": "2026-11-01T10:44:46.617+00:00",
-    "updatedAt": "2026-12-30T12:24:52.979436+00:00",
+    "updatedAt": "2026-12-31T12:49:41.880492+00:00",
     "seo": {
       "title": "GE-Proton 11-11 Released: Linux and SteamOS Hotfix",
       "description": "GE-Proton 11-11 arrives as a maintenance hotfix for Linux and SteamOS, focusing on regression management and stability for Windows games.",
@@ -2267,7 +2351,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 77
+    "viewCount": 78
   },
   {
     "status": "published",
@@ -2345,7 +2429,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-20T08:48:21.027+00:00",
-    "updatedAt": "2026-12-30T12:24:56.18627+00:00",
+    "updatedAt": "2026-12-31T12:56:46.9212+00:00",
     "seo": {
       "title": "Evaluating AI Agents: Moving Past Vibe Checks with Pipelines",
       "description": "Learn how to replace subjective AI agent testing with systematic, automated continuous evaluation pipelines using Google's reference architecture.",
@@ -2355,7 +2439,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 74
+    "viewCount": 76
   },
   {
     "status": "published",
@@ -2429,7 +2513,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-19T09:12:49.606+00:00",
-    "updatedAt": "2026-12-30T12:24:59.772746+00:00",
+    "updatedAt": "2026-12-31T13:31:34.207615+00:00",
     "seo": {
       "title": "Google's adk-recipes: Three-Layered ADK Architecture Guide",
       "description": "Explore Google's adk-recipes repository structure. Learn how its three-layered core, plugins, and contrib layout standardizes AI agent development.",
@@ -2439,7 +2523,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 79
+    "viewCount": 81
   },
   {
     "status": "published",
@@ -2513,7 +2597,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-18T08:15:02.567+00:00",
-    "updatedAt": "2026-12-30T12:25:03.467081+00:00",
+    "updatedAt": "2026-12-31T12:49:53.932384+00:00",
     "seo": {
       "title": "Anthropic Publishes Claude Research on ECDSA Curve Origins",
       "description": "Anthropic's research examining ECDSA curve origins using Claude raises important evaluation questions for software and security engineering teams.",
@@ -2523,7 +2607,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 83
+    "viewCount": 84
   },
   {
     "status": "published",
@@ -2593,7 +2677,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-17T07:58:45.537+00:00",
-    "updatedAt": "2026-12-30T12:25:06.904415+00:00",
+    "updatedAt": "2026-12-31T12:49:58.01983+00:00",
     "seo": {
       "title": "Google OAuth Adds DPoP Support for Refresh Tokens",
       "description": "Google OAuth platform now supports DPoP to cryptographically bind refresh tokens, helping development teams mitigate infostealer and MitM threats.",
@@ -2603,7 +2687,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 79
+    "viewCount": 80
   },
   {
     "status": "published",
@@ -2681,7 +2765,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-16T08:26:28.243+00:00",
-    "updatedAt": "2026-12-31T12:32:02.806944+00:00",
+    "updatedAt": "2026-12-31T12:50:02.197051+00:00",
     "seo": {
       "title": "Apigee Hybrid 1.17.0 Adds Native Model Context Protocol Support",
       "description": "Apigee hybrid 1.17.0 introduces native Model Context Protocol support, enabling enterprises to run secure MCP data planes inside Kubernetes clusters.",
@@ -2691,7 +2775,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 86
+    "viewCount": 87
   },
   {
     "status": "published",
@@ -2767,7 +2851,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-15T08:31:54.614+00:00",
-    "updatedAt": "2026-12-31T11:54:32.043281+00:00",
+    "updatedAt": "2026-12-31T19:21:27.573939+00:00",
     "seo": {
       "title": "Apple Unveils New Apple TV 4K with Siri AI and HomeView",
       "description": "Apple announced the new Apple TV 4K on October 13, 2026, featuring Siri AI and Apple HomeView. Explore the initial details and implications.",
@@ -2777,7 +2861,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 102
+    "viewCount": 104
   },
   {
     "status": "published",
@@ -2853,7 +2937,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-14T08:57:40.364+00:00",
-    "updatedAt": "2026-12-30T12:25:18.283964+00:00",
+    "updatedAt": "2026-12-31T12:50:10.194065+00:00",
     "seo": {
       "title": "Dragon Quest Creator Yuji Horii Releases 30-Minute AI Game",
       "description": "Dragon Quest co-creator Yuji Horii has released a game built using generative AI tools. Industry observers analyze the 30-minute prompt process.",
@@ -2863,7 +2947,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 94
+    "viewCount": 95
   },
   {
     "status": "published",
@@ -2939,7 +3023,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-13T10:55:12.175+00:00",
-    "updatedAt": "2026-12-30T12:25:21.745699+00:00",
+    "updatedAt": "2026-12-31T12:50:14.806678+00:00",
     "seo": {
       "title": "Doom: The Dark Ages Premium Edition Discounted to $30.09",
       "description": "An analysis of Fanatical's weekend digital retail promotion featuring Doom: The Dark Ages - Premium Edition at $30.09 alongside other titles.",
@@ -2949,7 +3033,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 94
+    "viewCount": 95
   },
   {
     "status": "published",
@@ -3027,7 +3111,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-12T11:14:10.155+00:00",
-    "updatedAt": "2026-12-30T12:25:25.223888+00:00",
+    "updatedAt": "2026-12-31T13:19:48.93499+00:00",
     "seo": {
       "title": "Google Launches Developer Knowledge API & MCP Server in Preview",
       "description": "Google's new Developer Knowledge API and official MCP Server give AI agents direct access to real-time Cloud, Firebase, and Android documentation.",
@@ -3037,7 +3121,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 99
+    "viewCount": 101
   },
   {
     "status": "published",
@@ -3115,7 +3199,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-11T10:14:50.363+00:00",
-    "updatedAt": "2026-12-30T12:25:28.689788+00:00",
+    "updatedAt": "2026-12-31T12:50:23.533947+00:00",
     "seo": {
       "title": "Google Open-Sources AQuA for Production AI Agent Diagnosis",
       "description": "Discover how Google's open-source AQuA reference implementation helps engineering teams detect and diagnose silent quality failures in production AI agents.",
@@ -3125,7 +3209,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 120
+    "viewCount": 121
   },
   {
     "status": "published",
@@ -3209,7 +3293,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-10T10:04:38.733+00:00",
-    "updatedAt": "2026-12-31T12:12:30.733695+00:00",
+    "updatedAt": "2026-12-31T12:50:27.671618+00:00",
     "seo": {
       "title": "OpenAI GPT-6 & Intelligent UI: Developer Guide",
       "description": "Explore OpenAI's GPT-6 rollout and Intelligent UI feature. Learn how dynamic, interactive components are replacing static text responses in AI chat.",
@@ -3219,7 +3303,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 101
+    "viewCount": 102
   },
   {
     "status": "published",
@@ -3373,7 +3457,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 6,
     "publishedAt": "2026-10-09T10:49:53.523+00:00",
-    "updatedAt": "2026-12-30T12:25:35.887876+00:00",
+    "updatedAt": "2026-12-31T13:29:48.791737+00:00",
     "seo": {
       "title": "Bit Reactor Recalls Furloughed Staff After Star Wars Sales",
       "description": "Bit Reactor has recalled over half of its furloughed workforce following the commercial success of Star Wars Zero Company, highlighting studio financial risks.",
@@ -3383,7 +3467,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 103
+    "viewCount": 105
   },
   {
     "status": "published",
@@ -3457,7 +3541,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-08T10:52:33.888+00:00",
-    "updatedAt": "2026-12-31T12:20:15.886617+00:00",
+    "updatedAt": "2026-12-31T17:30:20.060944+00:00",
     "seo": {
       "title": "EmbeddingGemma 2 Developer Guide: Modularity & Truncation",
       "description": "A technical implementation guide for Google's EmbeddingGemma 2, covering modular modality encoders and Matryoshka dimension truncation.",
@@ -3467,7 +3551,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 106
+    "viewCount": 108
   },
   {
     "status": "published",
@@ -3549,7 +3633,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-08T10:52:09.06+00:00",
-    "updatedAt": "2026-12-30T12:25:42.687865+00:00",
+    "updatedAt": "2026-12-31T17:00:19.89579+00:00",
     "seo": {
       "title": "Mistral Large 4 Now Available on Vercel AI Gateway",
       "description": "Mistral Large 4 is now available on Vercel AI Gateway. Learn how engineering teams can utilize unified API routing for the new model.",
@@ -3559,7 +3643,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 106
+    "viewCount": 108
   },
   {
     "status": "published",
@@ -3635,7 +3719,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-07T10:32:06.223+00:00",
-    "updatedAt": "2026-12-31T12:42:14.146249+00:00",
+    "updatedAt": "2026-12-31T12:50:44.191096+00:00",
     "seo": {
       "title": "Ubisoft Confirms No Active Watch Dogs Games in Development",
       "description": "Ubisoft addresses the future of the Watch Dogs franchise, confirming the IP holds brand value but has no active games currently in development.",
@@ -3645,7 +3729,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 118
+    "viewCount": 119
   },
   {
     "status": "published",
@@ -3715,7 +3799,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 2,
     "publishedAt": "2026-10-07T10:31:41.588+00:00",
-    "updatedAt": "2026-12-30T17:18:27.741158+00:00",
+    "updatedAt": "2026-12-31T12:50:48.438+00:00",
     "seo": {
       "title": "Beautiful Light PvPvE Extraction Shooter Targets 2026 Release",
       "description": "Tactical PvPvE extraction shooter Beautiful Light confirms a December 2026 Steam early access release date. Read the timeline and analysis.",
@@ -3725,7 +3809,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 122
+    "viewCount": 123
   },
   {
     "status": "published",
@@ -3805,7 +3889,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-07T10:31:15.271+00:00",
-    "updatedAt": "2026-12-31T12:04:46.459732+00:00",
+    "updatedAt": "2027-01-01T00:29:48.258767+00:00",
     "seo": {
       "title": "OpenAI Releases Lean Proof Formalizations for Mathematics",
       "description": "OpenAI publishes new research utilizing frontier models and the Lean proof assistant to formalize solutions for open mathematical problems.",
@@ -3815,7 +3899,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 107
+    "viewCount": 109
   },
   {
     "status": "published",
@@ -3887,7 +3971,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-06T10:41:19.526+00:00",
-    "updatedAt": "2026-12-30T12:25:56.681818+00:00",
+    "updatedAt": "2026-12-31T12:50:57.002915+00:00",
     "seo": {
       "title": "Divine Frequency Launches Early Access in Indie Milestone",
       "description": "Divine Frequency arrives in early access at 70 percent completion, balancing independent game delivery against the loss of its lead writer.",
@@ -3897,7 +3981,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 107
+    "viewCount": 108
   },
   {
     "status": "published",
@@ -3989,7 +4073,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-06T10:40:55.359+00:00",
-    "updatedAt": "2026-12-31T12:06:08.116297+00:00",
+    "updatedAt": "2026-12-31T12:51:01.083434+00:00",
     "seo": {
       "title": "Arc Raiders and The Finals Head to Film and TV",
       "description": "Embark Studios partners with Chernin Entertainment to bring Arc Raiders and The Finals to film and television. Discover the latest adaptation details.",
@@ -3999,7 +4083,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 128
+    "viewCount": 129
   },
   {
     "status": "published",
@@ -4079,7 +4163,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-06T10:40:29.49+00:00",
-    "updatedAt": "2026-12-30T12:26:03.351061+00:00",
+    "updatedAt": "2026-12-31T12:59:12.084807+00:00",
     "seo": {
       "title": "Gears of War: E-Day Uses Xbox Series S SSD as Virtual Memory",
       "description": "An analysis of how The Coalition utilizes the Xbox Series S SSD as a virtual memory extension for Gears of War: E-Day, exploring engineering tradeoffs.",
@@ -4089,7 +4173,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 116
   },
   {
     "status": "published",
@@ -4159,7 +4243,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-05T23:17:44.582+00:00",
-    "updatedAt": "2026-12-31T12:18:59.591334+00:00",
+    "updatedAt": "2026-12-31T12:51:09.649726+00:00",
     "seo": {
       "title": "OpenAI Outlines EU Text Provenance Framework for Researchers",
       "description": "OpenAI has published its initial framework for EU text provenance compliance, detailing watermarking approaches for researchers in a phased rollout.",
@@ -4169,7 +4253,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 110
+    "viewCount": 111
   },
   {
     "status": "published",
@@ -4243,7 +4327,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-05T10:47:05.799+00:00",
-    "updatedAt": "2026-12-31T12:10:01.760189+00:00",
+    "updatedAt": "2026-12-31T12:51:14.427459+00:00",
     "seo": {
       "title": "Jagex Announces Fourth RuneScape MMORPG Under Working Title RS4",
       "description": "Jagex has announced a fourth-generation RuneScape MMO under the working title RS4 at RuneFest, confirming a concurrent live-service strategy.",
@@ -4253,7 +4337,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 111
+    "viewCount": 112
   },
   {
     "status": "published",
@@ -4323,7 +4407,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-05T10:46:40.286+00:00",
-    "updatedAt": "2026-12-30T12:26:13.452639+00:00",
+    "updatedAt": "2026-12-31T12:51:20.460365+00:00",
     "seo": {
       "title": "RuneScape: Dragonwilds 2026-2027 Content Roadmap Announced",
       "description": "Jagex has detailed its multi-year content roadmap for RuneScape: Dragonwilds, outlining structural plans for 2026 and 2027 following the 1.0 release.",
@@ -4333,7 +4417,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 125
+    "viewCount": 127
   },
   {
     "status": "published",
@@ -4413,7 +4497,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-04T15:29:16.911+00:00",
-    "updatedAt": "2026-12-31T12:22:56.118214+00:00",
+    "updatedAt": "2026-12-31T12:51:24.782456+00:00",
     "seo": {
       "title": "Quake Rooftops Jam Analyzes Classic BSP Level Design",
       "description": "Explore how the Quake Rooftops Jam fan level pack pushes modern community design within 1996 engine constraints ahead of the game's 30th anniversary.",
@@ -4423,7 +4507,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 113
+    "viewCount": 114
   },
   {
     "status": "published",
@@ -4485,7 +4569,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-04T10:01:49.247+00:00",
-    "updatedAt": "2026-12-31T11:58:19.718119+00:00",
+    "updatedAt": "2026-12-31T12:51:28.993458+00:00",
     "seo": {
       "title": "Battlestar Galactica Update Shifts Leadership to New Captain",
       "description": "The latest Battlestar Galactica release introduces a new commanding officer, moving franchise leadership past historical figures like William Adama.",
@@ -4495,7 +4579,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 113
+    "viewCount": 114
   },
   {
     "status": "published",
@@ -4565,7 +4649,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-04T10:01:22.895+00:00",
-    "updatedAt": "2026-12-31T12:16:23.422038+00:00",
+    "updatedAt": "2026-12-31T12:51:33.085087+00:00",
     "seo": {
       "title": "Apple Releases Apple Pass Designer for Wallet Assets",
       "description": "Apple has published the Apple Pass Designer resource on its developer portal, offering new official guidance for Apple Wallet asset creation.",
@@ -4575,7 +4659,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 108
+    "viewCount": 109
   },
   {
     "status": "published",
@@ -4651,7 +4735,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-03T09:24:28.244+00:00",
-    "updatedAt": "2026-12-31T11:55:49.3633+00:00",
+    "updatedAt": "2026-12-31T12:51:37.203917+00:00",
     "seo": {
       "title": "Gears of War: E-Day Early Access Launch & Platform Details",
       "description": "Explore the Gears of War: E-Day early access launch details, including Game Pass integration, Premium Edition availability, and platform strategy.",
@@ -4661,7 +4745,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 112
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -4735,7 +4819,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-03T09:24:05.636+00:00",
-    "updatedAt": "2026-12-30T12:26:30.601167+00:00",
+    "updatedAt": "2026-12-31T12:54:10.712432+00:00",
     "seo": {
       "title": "Cloudflare Releases Clef: Open-Weight Models & RL Fine-Tuning",
       "description": "Cloudflare introduces Clef, a new platform featuring open-weight decision models and reinforcement learning fine-tuning for edge automation tasks.",
@@ -4745,7 +4829,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 118
   },
   {
     "status": "published",
@@ -4823,7 +4907,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-03T09:23:41.188+00:00",
-    "updatedAt": "2026-12-30T12:26:34.171921+00:00",
+    "updatedAt": "2026-12-31T12:51:45.642958+00:00",
     "seo": {
       "title": "Cloudflare OHTTP Gateway: Privacy-Preserving Proxy Architecture",
       "description": "Analyze the technical architecture of Cloudflare's new OHTTP Gateway. Learn how engineering teams implement privacy-preserving proxy infrastructure.",
@@ -4833,7 +4917,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 112
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -4909,7 +4993,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 2,
     "publishedAt": "2026-10-02T16:20:51.393+00:00",
-    "updatedAt": "2026-12-31T11:53:08.508568+00:00",
+    "updatedAt": "2026-12-31T12:51:49.684377+00:00",
     "seo": {
       "title": "SteamVR Beta 2.18.2 Released: Runtime Stability Updates",
       "description": "Examine the technical implications of Valve's SteamVR Beta 2.18.2 release, focusing on targeted runtime stability patches and bug fixes.",
@@ -4919,7 +5003,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 108
+    "viewCount": 109
   },
   {
     "status": "published",
@@ -4993,7 +5077,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-10-02T10:00:46.926+00:00",
-    "updatedAt": "2026-12-30T12:26:41.09705+00:00",
+    "updatedAt": "2026-12-31T13:26:30.493133+00:00",
     "seo": {
       "title": "Accelerating Video Diffusion on TPUs with Splash Attention",
       "description": "Explore how Sparse VideoGen and optimized Splash Attention kernels resolve quadratic latency bottlenecks for video diffusion models on Google TPUs.",
@@ -5003,7 +5087,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 120
+    "viewCount": 122
   },
   {
     "status": "published",
@@ -5073,7 +5157,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-02T10:00:20.021+00:00",
-    "updatedAt": "2026-12-30T12:26:44.653451+00:00",
+    "updatedAt": "2026-12-31T13:11:52.986599+00:00",
     "seo": {
       "title": "Google Announces Gemini 4 Argon: What We Know So Far",
       "description": "Google has announced the Gemini 4 Argon model on its official research blog. Review what is currently known and what technical details are missing.",
@@ -5083,7 +5167,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 116
   },
   {
     "status": "published",
@@ -5159,7 +5243,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-01T10:25:03.585+00:00",
-    "updatedAt": "2026-12-30T12:26:48.111919+00:00",
+    "updatedAt": "2027-01-01T09:01:11.875884+00:00",
     "seo": {
       "title": "SteamOS 3.8.28 Stable Released With Broad Hardware Support",
       "description": "Valve officially pushes SteamOS 3.8.28 to the stable channel, bringing targeted system updates and expanded hardware compatibility for Linux gaming.",
@@ -5169,7 +5253,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 110
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -5239,7 +5323,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-01T10:24:38.687+00:00",
-    "updatedAt": "2026-12-30T12:26:51.539077+00:00",
+    "updatedAt": "2026-12-31T12:52:05.970374+00:00",
     "seo": {
       "title": "Managing Legacy Asset Refreshes: Pokémon 30th Anniversary Case Study",
       "description": "Explore how long-running intellectual properties handle legacy asset refreshes and multi-channel consistency across digital and physical ecosystems.",
@@ -5249,7 +5333,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 108
+    "viewCount": 109
   },
   {
     "status": "published",
@@ -5327,7 +5411,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-10-01T10:24:14.501+00:00",
-    "updatedAt": "2026-12-31T12:39:43.586343+00:00",
+    "updatedAt": "2026-12-31T12:52:10.153427+00:00",
     "seo": {
       "title": "Google Cloud API Gateway Adds Native MCP Support for REST APIs",
       "description": "Google Cloud API Gateway now natively supports the Model Context Protocol, enabling teams to expose REST services to AI agents using OpenAPI annotations.",
@@ -5337,7 +5421,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 108
+    "viewCount": 109
   },
   {
     "status": "published",
@@ -5425,7 +5509,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-25T09:03:39.085+00:00",
-    "updatedAt": "2026-12-31T12:43:33.086124+00:00",
+    "updatedAt": "2026-12-31T12:52:14.372937+00:00",
     "seo": {
       "title": "Summer Eternal's Player Equity Plan: Legal & Business Analysis",
       "description": "Analyzing the corporate governance and legal hurdles of Summer Eternal's experimental player equity initiative for indie game development studios.",
@@ -5435,7 +5519,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 118
+    "viewCount": 119
   },
   {
     "status": "published",
@@ -5509,7 +5593,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-25T09:03:13.356+00:00",
-    "updatedAt": "2026-12-30T12:27:01.854912+00:00",
+    "updatedAt": "2026-12-31T12:52:18.467577+00:00",
     "seo": {
       "title": "Path of Exile 2 Achieves Steam Deck Verified Status",
       "description": "Grinding Gear Games has secured Steam Deck Verification for Path of Exile 2 ahead of its December release, overcoming prior UI text hurdles.",
@@ -5519,7 +5603,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 112
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -5599,7 +5683,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-25T09:02:48.299+00:00",
-    "updatedAt": "2026-12-31T09:59:46.374825+00:00",
+    "updatedAt": "2026-12-31T12:52:22.348105+00:00",
     "seo": {
       "title": "Arc Raiders October Test Introduces Optional PvE Mode",
       "description": "Embark Studios announces an October test for Arc Raiders featuring a toggle-based PvE mode and adjusted loot economies for extraction shooters.",
@@ -5609,7 +5693,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 115
+    "viewCount": 116
   },
   {
     "status": "published",
@@ -5689,7 +5773,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-22T08:50:00.951+00:00",
-    "updatedAt": "2026-12-31T09:22:13.528672+00:00",
+    "updatedAt": "2026-12-31T12:52:26.741463+00:00",
     "seo": {
       "title": "Bungie Unvaults Destiny 2 Content: Engineering Analysis",
       "description": "Evaluating Bungie's decision to unvault Destiny 2 content through the lens of technical legacy asset integration, engine updates, and maintenance.",
@@ -5699,7 +5783,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 113
+    "viewCount": 114
   },
   {
     "status": "published",
@@ -5773,7 +5857,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-20T08:49:51.223+00:00",
-    "updatedAt": "2026-12-30T12:27:12.366275+00:00",
+    "updatedAt": "2026-12-31T12:55:33.658609+00:00",
     "seo": {
       "title": "FFXIV Switch 2 Port & December 2026 Roadmap: Developer Analysis",
       "description": "Explore the engineering and live-service strategy behind Final Fantasy XIV expanding to Nintendo Switch 2 ahead of the December 2026 milestone.",
@@ -5783,7 +5867,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 116
   },
   {
     "status": "published",
@@ -5861,7 +5945,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-20T08:49:26.335+00:00",
-    "updatedAt": "2026-12-30T12:27:15.651063+00:00",
+    "updatedAt": "2026-12-31T13:13:13.213436+00:00",
     "seo": {
       "title": "Dungeon Crawler Carl Expansion: Peacock Series & Final Novels",
       "description": "The LitRPG hit Dungeon Crawler Carl expands with a Peacock TV adaptation by Fuzzy Door and a two-novel final chapter for the book series.",
@@ -5871,7 +5955,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 111
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -5947,7 +6031,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-20T08:49:02.088+00:00",
-    "updatedAt": "2026-12-30T12:27:19.460191+00:00",
+    "updatedAt": "2026-12-31T12:52:39.333384+00:00",
     "seo": {
       "title": "EA Sports FC 27 Early Review: Hubs, Tactics & AI",
       "description": "Early reviews for EA Sports FC 27 analyze structural shifts like open-world hubs and revised tactics, alongside persistent legacy AI pathing challenges.",
@@ -5957,7 +6041,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 117
   },
   {
     "status": "published",
@@ -6031,7 +6115,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-19T08:16:56.869+00:00",
-    "updatedAt": "2026-12-31T11:35:00.507026+00:00",
+    "updatedAt": "2026-12-31T12:52:43.341488+00:00",
     "seo": {
       "title": "EA Sports FC 27 10-Hour EA Play Trial Available Now",
       "description": "EA Sports FC 27 launches a 10-hour EA Play trial on Xbox and PC, offering progress carryover for Xbox Game Pass Ultimate and PC Game Pass subscribers.",
@@ -6041,7 +6125,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 117
+    "viewCount": 118
   },
   {
     "status": "published",
@@ -6115,7 +6199,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-19T08:16:32.79+00:00",
-    "updatedAt": "2026-12-31T12:38:39.064816+00:00",
+    "updatedAt": "2026-12-31T12:52:47.444838+00:00",
     "seo": {
       "title": "Cloudflare Saves 100TB RAM Using Rust and Mathematical Optimization",
       "description": "Discover how Cloudflare reduced edge network memory usage by 100TB using Rust and algorithmic efficiency, delivering massive infrastructure savings.",
@@ -6125,7 +6209,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 115
   },
   {
     "status": "published",
@@ -6199,7 +6283,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-19T08:16:09.335+00:00",
-    "updatedAt": "2026-12-30T12:27:30.477117+00:00",
+    "updatedAt": "2026-12-31T13:02:59.504084+00:00",
     "seo": {
       "title": "War Thunder Screenshot Competition & Sky Odyssey Update Analysis",
       "description": "Examine how Gaijin Entertainment uses low-overhead community loops and screenshot competitions to sustain engagement following major game updates.",
@@ -6209,7 +6293,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 124
+    "viewCount": 126
   },
   {
     "status": "published",
@@ -6291,7 +6375,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-18T08:30:02.561+00:00",
-    "updatedAt": "2026-12-31T12:17:42.377931+00:00",
+    "updatedAt": "2026-12-31T12:52:55.652004+00:00",
     "seo": {
       "title": "Decoding Cosmic Signals with Deep Learning and Keras",
       "description": "Explore how Keras and deep learning decode cosmic signals in astroparticle physics, offering blueprints for enterprise telemetry and anomaly detection.",
@@ -6301,7 +6385,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 112
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -6377,7 +6461,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-18T08:29:39.555+00:00",
-    "updatedAt": "2026-12-30T12:27:37.407859+00:00",
+    "updatedAt": "2026-12-31T12:52:59.868464+00:00",
     "seo": {
       "title": "Scaling Real-Time AI Agents with Session Load Balancing",
       "description": "Discover how session-aware load balancing and hybrid routing algorithms prevent server saturation when scaling stateful, real-time AI agent workloads.",
@@ -6387,7 +6471,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 111
+    "viewCount": 112
   },
   {
     "status": "published",
@@ -6479,7 +6563,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-17T15:14:53.618+00:00",
-    "updatedAt": "2026-12-31T12:40:57.489461+00:00",
+    "updatedAt": "2027-01-01T05:08:52.771625+00:00",
     "seo": {
       "title": "Final Fantasy VII Revelation Set for April 2027 Release",
       "description": "Square Enix announces Final Fantasy VII Revelation for April 2027, detailing the trilogy conclusion and physical media constraints at TGS 2026.",
@@ -6489,7 +6573,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 119
   },
   {
     "status": "published",
@@ -6563,7 +6647,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-16T20:21:50.015+00:00",
-    "updatedAt": "2026-12-31T09:04:16.84253+00:00",
+    "updatedAt": "2026-12-31T12:53:07.972225+00:00",
     "seo": {
       "title": "Google Introduces Agent Anomaly Detection for Gemini Enterprise",
       "description": "Google announces Agent Anomaly Detection in Private Preview for Gemini Enterprise, featuring asynchronous OpenTelemetry trace analysis and OWASP guardrails.",
@@ -6573,7 +6657,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 118
   },
   {
     "status": "published",
@@ -6671,7 +6755,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-16T08:53:13.971+00:00",
-    "updatedAt": "2026-12-30T15:41:40.37028+00:00",
+    "updatedAt": "2026-12-31T13:06:47.207378+00:00",
     "seo": {
       "title": "Sega and Netflix Partner for Multi-Title Adaptation Slate",
       "description": "Sega and Netflix announce a multi-title adaptation partnership, bringing Crazy Taxi, Sonic the Hedgehog, and Stranger Than Heaven to film and TV.",
@@ -6681,7 +6765,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 113
+    "viewCount": 115
   },
   {
     "status": "published",
@@ -6755,7 +6839,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-16T08:52:49.84+00:00",
-    "updatedAt": "2026-12-31T10:37:11.825249+00:00",
+    "updatedAt": "2026-12-31T12:53:16.144812+00:00",
     "seo": {
       "title": "Cloudflare New Controls Block AI Training Keep Search Visibility",
       "description": "Cloudflare launches account-level edge controls to help web operators allow search indexing while blocking dual-purpose bots from AI training ingestion.",
@@ -6765,7 +6849,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 113
+    "viewCount": 114
   },
   {
     "status": "published",
@@ -6841,7 +6925,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-15T20:24:46.264+00:00",
-    "updatedAt": "2026-12-30T12:27:55.025301+00:00",
+    "updatedAt": "2026-12-31T13:04:17.305198+00:00",
     "seo": {
       "title": "Gemini 3.8 Live & Extended Thinking: Developer Overview",
       "description": "Google announces Gemini 3.8 Live and Extended Thinking. Explore the technical divide between real-time streaming latency and reasoning loops.",
@@ -6851,7 +6935,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 111
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -6925,7 +7009,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-15T08:58:36.194+00:00",
-    "updatedAt": "2026-12-30T12:27:58.496536+00:00",
+    "updatedAt": "2026-12-31T13:11:30.442215+00:00",
     "seo": {
       "title": "Avatar The Last Airbender: The Living Typhoon Announced on Steam",
       "description": "An official Steam store page reveals Avatar The Last Airbender: The Living Typhoon, highlighting new cross-media production strategies.",
@@ -6935,7 +7019,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 108
+    "viewCount": 110
   },
   {
     "status": "published",
@@ -7079,7 +7163,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-14T21:02:50.725+00:00",
-    "updatedAt": "2026-12-30T12:28:02.034776+00:00",
+    "updatedAt": "2026-12-31T13:08:05.180535+00:00",
     "seo": {
       "title": "Valve Steam Frame VR Headset: Pricing & Developer Strategy",
       "description": "Explore Valve's Steam Frame VR headset launch, 1,059 USD pricing, hybrid rendering, and hardware specifications for software engineers.",
@@ -7089,7 +7173,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 118
   },
   {
     "status": "published",
@@ -7185,7 +7269,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-14T09:13:29.537+00:00",
-    "updatedAt": "2026-12-31T12:00:55.77584+00:00",
+    "updatedAt": "2026-12-31T12:53:32.62761+00:00",
     "seo": {
       "title": "BlizzCon 2026: Diablo 5, StarCraft Shooter & Legacy Remasters",
       "description": "Blizzard's BlizzCon 2026 roadmap outlines long-term release windows, including Diablo 5 in 2029, a new StarCraft shooter, and legacy Warcraft revivals.",
@@ -7195,7 +7279,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 117
+    "viewCount": 118
   },
   {
     "status": "published",
@@ -7265,7 +7349,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-14T09:13:06.83+00:00",
-    "updatedAt": "2026-12-31T12:17:17.026709+00:00",
+    "updatedAt": "2026-12-31T12:57:56.891609+00:00",
     "seo": {
       "title": "Using Apple Accessory Dimensional Drawings in CAD Workflows",
       "description": "Learn how to integrate Apple accessory dimensional drawings into CAD pipelines to ensure physical fit, clear sensors, and reduce prototype costs.",
@@ -7275,7 +7359,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 117
+    "viewCount": 119
   },
   {
     "status": "published",
@@ -7353,7 +7437,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-13T14:34:21.273+00:00",
-    "updatedAt": "2026-12-31T11:36:22.363685+00:00",
+    "updatedAt": "2026-12-31T12:53:40.903135+00:00",
     "seo": {
       "title": "Swapmeat 4-Player Roguelike Co-Op Free on Steam",
       "description": "Discover the limited-time free Steam promotion for 4-player roguelike co-op game Swapmeat, analyzing its user acquisition strategy and mechanics.",
@@ -7363,7 +7447,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 115
+    "viewCount": 116
   },
   {
     "status": "published",
@@ -7437,7 +7521,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-13T08:31:27.347+00:00",
-    "updatedAt": "2026-12-31T11:51:47.87239+00:00",
+    "updatedAt": "2026-12-31T12:53:45.044469+00:00",
     "seo": {
       "title": "Genkit Go Agent Skills: Reducing Token Overhead",
       "description": "Discover how Genkit Go's new Agent Skills feature uses progressive disclosure and SKILL.md bundles to manage context window bloat in backend apps.",
@@ -7447,7 +7531,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 120
+    "viewCount": 121
   },
   {
     "status": "published",
@@ -7529,7 +7613,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-13T08:31:05.411+00:00",
-    "updatedAt": "2026-12-30T12:28:20.635645+00:00",
+    "updatedAt": "2026-12-31T12:53:49.065018+00:00",
     "seo": {
       "title": "Cloud TPU Native vLLM for Long-Context Embeddings",
       "description": "Explore Google Cloud's native vLLM integration on Cloud TPU for high-throughput, long-context embedding inference in enterprise RAG workflows.",
@@ -7539,7 +7623,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 109
+    "viewCount": 111
   },
   {
     "status": "published",
@@ -7617,7 +7701,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-12T13:41:42.625+00:00",
-    "updatedAt": "2026-12-31T12:34:32.135574+00:00",
+    "updatedAt": "2026-12-31T12:53:53.13873+00:00",
     "seo": {
       "title": "Google Cloud API Gateway Adds Native Model Routing",
       "description": "Google Cloud API Gateway now features native model routing in Public Preview, allowing declarative multi-LLM management using OpenAPI 3.x specs.",
@@ -7627,7 +7711,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 115
   },
   {
     "status": "published",
@@ -7682,7 +7766,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-12T08:14:05.291+00:00",
-    "updatedAt": "2026-12-30T12:28:27.552843+00:00",
+    "updatedAt": "2026-12-31T13:23:05.508201+00:00",
     "seo": {
       "title": "Building Zero-Trust AI Agents with Google ADK",
       "description": "Learn how to secure Google Agent Development Kit deployments using gVisor sandboxing, semantic gateways, and cryptographic verification.",
@@ -7692,7 +7776,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 104
+    "viewCount": 106
   },
   {
     "status": "published",
@@ -7751,7 +7835,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-12T08:13:42.429+00:00",
-    "updatedAt": "2026-12-30T12:28:31.061668+00:00",
+    "updatedAt": "2026-12-31T12:54:01.305869+00:00",
     "seo": {
       "title": "Perplexity Adopts OpenAI GPT-6 Astra for Systems Management",
       "description": "Perplexity integrates OpenAI's GPT-6 Astra for software maintenance, monitoring, and operations, signaling a shift toward autonomous management.",
@@ -7761,7 +7845,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 112
+    "viewCount": 113
   },
   {
     "status": "published",
@@ -7820,7 +7904,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-11T14:42:08.758+00:00",
-    "updatedAt": "2026-12-31T12:26:43.615491+00:00",
+    "updatedAt": "2026-12-31T12:54:05.388447+00:00",
     "seo": {
       "title": "Google TPU Microbenchmarks: Guide for ML Performance Tuning",
       "description": "Explore Google's open-source TPU microbenchmark suite. Learn how ML engineers isolate subsystems, build Roofline models, and optimize XLA kernels.",
@@ -7830,7 +7914,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 116
+    "viewCount": 117
   },
   {
     "status": "published",
@@ -7895,7 +7979,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 3,
     "publishedAt": "2026-09-11T08:16:38.308+00:00",
-    "updatedAt": "2026-12-30T12:28:38.056702+00:00",
+    "updatedAt": "2026-12-31T13:00:25.791768+00:00",
     "seo": {
       "title": "Xbox Picks Up Kojima's Physint After Sony Cancels Development",
       "description": "Microsoft Xbox steps in to publish Hideo Kojima's tactical project Physint following Sony's departure. Read the business and development analysis.",
@@ -7905,7 +7989,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 119
+    "viewCount": 121
   },
   {
     "status": "published",
@@ -7960,7 +8044,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-11T08:16:14.307+00:00",
-    "updatedAt": "2026-12-30T12:28:41.277487+00:00",
+    "updatedAt": "2026-12-31T13:05:43.392566+00:00",
     "seo": {
       "title": "Gemini Enterprise Agent Platform Adds Evaluation Tools",
       "description": "Google's GA release of evaluation tools for the Gemini Enterprise Agent Platform brings standardized validation and custom metrics to AI agent pipelines.",
@@ -7970,7 +8054,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 115
+    "viewCount": 117
   },
   {
     "status": "published",
@@ -8039,7 +8123,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-10T08:24:36.716+00:00",
-    "updatedAt": "2026-12-30T12:28:44.846503+00:00",
+    "updatedAt": "2026-12-31T12:54:17.607895+00:00",
     "seo": {
       "title": "Google Releases Agent Development Kit for Kotlin 1.0",
       "description": "Google launches Agent Development Kit for Kotlin 1.0, bringing multi-agent orchestration, KMP support, and reflection-free function calling.",
@@ -8049,7 +8133,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 105
+    "viewCount": 106
   },
   {
     "status": "published",
@@ -8118,7 +8202,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-10T08:24:16.264+00:00",
-    "updatedAt": "2026-12-31T12:44:55.71385+00:00",
+    "updatedAt": "2026-12-31T12:54:21.798022+00:00",
     "seo": {
       "title": "Harness Engineering for AI Coding Agents: Evaluation & Iteration",
       "description": "Learn how harness engineering replaces slow end-to-end benchmarks with localized behavioral evaluations, accelerating AI coding agent iteration.",
@@ -8128,7 +8212,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 122
+    "viewCount": 123
   },
   {
     "status": "published",
@@ -8225,7 +8309,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-10T08:23:55.626+00:00",
-    "updatedAt": "2026-12-31T12:37:10.338409+00:00",
+    "updatedAt": "2026-12-31T12:54:25.989215+00:00",
     "seo": {
       "title": "Apple iPhone 18 Pro and iPhone Duo: Mobile Developer Guide",
       "description": "Apple's September 2026 lineup introduces the iPhone 18 Pro and iPhone Duo. Learn what mobile engineering teams need to know about new hardware.",
@@ -8235,7 +8319,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": true,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 115
   },
   {
     "status": "published",
@@ -8294,7 +8378,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 5,
     "publishedAt": "2026-09-03T14:12:28.322506+00:00",
-    "updatedAt": "2026-12-31T12:15:05.658489+00:00",
+    "updatedAt": "2026-12-31T12:54:30.10653+00:00",
     "seo": {
       "title": "How Cloudflare Saved 100 Terabytes of RAM in 1.1.1.1 DNS Cache",
       "description": "Cloudflare reduced memory usage by 100 terabytes across its global 1.1.1.1 DNS infrastructure through struct layout tuning and allocator optimization.",
@@ -8304,7 +8388,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 120
+    "viewCount": 121
   },
   {
     "status": "published",
@@ -8373,7 +8457,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "authorRole": "CodePlay Insights Editorial Team",
     "readingMinutes": 4,
     "publishedAt": "2026-09-02T15:49:04.704569+00:00",
-    "updatedAt": "2026-12-30T12:29:00.320353+00:00",
+    "updatedAt": "2026-12-31T12:54:34.262775+00:00",
     "seo": {
       "title": "Inside Cloudflare's 100TB RAM Savings: DNS Cache Optimization",
       "description": "Cloudflare reclaimed 100 terabytes of memory across its global 1.1.1.1 network by optimizing DNS cache data structures and byte padding.",
@@ -8383,7 +8467,7 @@ export const INSIGHTS_ARTICLES: InsightsArticle[] = [
     "featured": false,
     "trending": false,
     "breaking": false,
-    "viewCount": 114
+    "viewCount": 115
   }
 ];
 
