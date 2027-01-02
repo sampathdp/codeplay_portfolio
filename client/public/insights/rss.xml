@@ -6,8 +6,17 @@
     <atom:link href="https://codeplaystudios.com/insights/rss.xml" rel="self" type="application/rss+xml" />
     <description>Original technology, AI and gaming analysis with the CodePlay developer take — for developers, gamers and businesses.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:15:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:47:56 GMT</lastBuildDate>
     <ttl>60</ttl>
+    <item>
+      <title>Integrating Decision Models with A2UI: What Developers Need to Know</title>
+      <link>https://codeplaystudios.com/insights/integrating-decision-models-with-a2ui</link>
+      <guid isPermaLink="true">https://codeplaystudios.com/insights/integrating-decision-models-with-a2ui</guid>
+      <pubDate>Sat, 02 Jan 2027 10:44:07 GMT</pubDate>
+      <category>Artificial Intelligence</category>
+      <description>Google&apos;s A2UI open protocol introduces a structured way for AI agents to present dynamic user interfaces rather than relying solely on text.</description>
+      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2027/01/integrating-decision-models-with-a2ui/primary.webp" type="image/webp" />
+    </item>
     <item>
       <title>Google&apos;s ARD and AI Catalog: A Framework for Agentic Web Discovery</title>
       <link>https://codeplaystudios.com/insights/google-ard-ai-catalog-agentic-web</link>
@@ -448,15 +457,6 @@
       <category>Developer Tools</category>
       <description>Jagex announces a fourth-generation RuneScape MMO at RuneFest Birmingham, opting for a concurrent ecosystem strategy rather than a replacement sequel.</description>
       <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/jagex-announces-fourth-runescape-mmorpg-rs4/primary.webp" type="image/webp" />
-    </item>
-    <item>
-      <title>Jagex Outlines RuneScape: Dragonwilds 2026 and 2027 Content Roadmaps</title>
-      <link>https://codeplaystudios.com/insights/runescape-dragonwilds-2026-2027-content-roadmap</link>
-      <guid isPermaLink="true">https://codeplaystudios.com/insights/runescape-dragonwilds-2026-2027-content-roadmap</guid>
-      <pubDate>Mon, 05 Oct 2026 10:46:40 GMT</pubDate>
-      <category>Open Source</category>
-      <description>Jagex has outlined its multi-year content roadmap for RuneScape: Dragonwilds, detailing structural plans for 2026 and 2027 following the survival game&apos;s 1.0 cross-platform launch.</description>
-      <enclosure url="https://dsbiodbztcijckjlkmnq.supabase.co/storage/v1/object/public/insights-media/insights/2026/10/runescape-dragonwilds-2026-2027-content-roadmap/primary.webp" type="image/webp" />
     </item>
   </channel>
 </rss>
